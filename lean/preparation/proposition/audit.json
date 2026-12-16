@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For a triangle all six permutations work, so four points give a useful test.",
+      "clause": "fixed",
+      "conclusion": "On two copies of a convex quadrilateral exchange two adjacent vertices while fixing the others. A boundary edge then maps to a diagonal, impossible because the number of incident triangles must agree.",
+      "definitions": "The permutation is part of the existential counterexample before negating compatibility.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "The square is in general position and its adjacent transposition is bijective.",
+      "quantifiers": "One pair and one fixed permutation witness the failure of realization.",
+      "scope_and_credit": "The Open Problems Project attributes the obstruction for prescribed pairs to Alan Saalfeld.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a triangle all six permutations work, so four points give a useful test.",
+      "clause": "failure",
+      "conclusion": "On two copies of a convex quadrilateral exchange two adjacent vertices while fixing the others. A boundary edge then maps to a diagonal, impossible because the number of incident triangles must agree.",
+      "definitions": "A boundary edge cannot become an interior diagonal in the common abstract mesh.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "The square is in general position and its adjacent transposition is bijective.",
+      "quantifiers": "One pair and one fixed permutation witness the failure of realization.",
+      "scope_and_credit": "The Open Problems Project attributes the obstruction for prescribed pairs to Alan Saalfeld.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f35e0a4cc320dd716d79f75faab934f4341f18c8b1683f1fc1d2100796164c14",
+  "repository": "lean4human/L4H-20261216-112701-BA5F-ObstructionToAPrescribedVertexCorrespondence",
+  "reviewer_operation": "site-review-aOFASgqD0WpMH4ZPQouVNUxqBcgJ1IuucB9NZ5wbdyM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Saalfeld Figure 5 and the necessary hull condition in Section 3.2 motivate the obstruction. On two copies of a convex quadrilateral exchange two adjacent vertices while fixing the others. A boundary edge then maps to a diagonal, impossible because the number of incident triangles must agree.",
+  "source_digest": "53161f5cd2df9d764b4c4578ee52694de5c61f8f7d1c4797e16dcc4611235e4b",
+  "target_id": "proposition"
+}

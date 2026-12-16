@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-112701-BA5F-ObstructionToAPrescribedVertexCorrespondence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2a350d4e8df7e53faace128fd082e12ec0fa30379cca9ff11b83d78275b69fc4",
+      "source": {
+        "revision": "27049bf65a611f5ace84cfc969d0bc146e8707ce",
+        "path": "README.md",
+        "sha256": "53161f5cd2df9d764b4c4578ee52694de5c61f8f7d1c4797e16dcc4611235e4b",
+        "authors": [
+          "Alan Saalfeld"
+        ],
+        "locator": "Problem 38, Partial and Related Results, prescribed full bijection",
+        "prior_credit": "The Open Problems Project attributes the obstruction for prescribed pairs to Alan Saalfeld."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exist two equally large planar sets in general position with equal hull sizes and a prescribed bijection of all vertices for which no compatible triangulations realize that bijection.",
+          "title": "Obstruction to a prescribed vertex correspondence",
+          "value": "A correspondence can obstruct a mesh even when both input sets are in convex position."
+        },
+        "zh": {
+          "statement": "存在两组总点数相同且凸包顶点数相同的平面一般位置点，以及一组预先指定的全体顶点双射，任何兼容三角剖分都无法实现该双射。",
+          "title": "指定所有顶点对应时的剖分障碍",
+          "value": "即使两组点都处于凸位置，预设的对应关系仍可能阻碍剖分。"
+        }
+      }
+    }
+  }
 }

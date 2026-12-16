@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "2a350d4e8df7e53faace128fd082e12ec0fa30379cca9ff11b83d78275b69fc4",
-      "source": {
-        "revision": "27049bf65a611f5ace84cfc969d0bc146e8707ce",
-        "path": "README.md",
-        "sha256": "53161f5cd2df9d764b4c4578ee52694de5c61f8f7d1c4797e16dcc4611235e4b",
-        "authors": [
-          "Alan Saalfeld"
-        ],
-        "locator": "Problem 38, Partial and Related Results, prescribed full bijection",
-        "prior_credit": "The Open Problems Project attributes the obstruction for prescribed pairs to Alan Saalfeld."
-      },
       "reading": {
         "en": {
           "statement": "There exist two equally large planar sets in general position with equal hull sizes and a prescribed bijection of all vertices for which no compatible triangulations realize that bijection.",
@@ -35,7 +23,43 @@
           "title": "指定所有顶点对应时的剖分障碍",
           "value": "即使两组点都处于凸位置，预设的对应关系仍可能阻碍剖分。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "There is no requirement that the prescribed permutation respect hull adjacency. On three vertices all permutations work.",
+        "correspondence": {
+          "conclusion": "There exists a bad full bijection, even though other bijections can work.",
+          "correspondence": "The witness permutation reindexes the second drawing once. Negation forbids a common face family for precisely that permutation.",
+          "definitions": "A mesh covers its region exactly with nondegenerate closed triangles. All labels occur. Triangles intersect exactly in the convex hull of their shared labels. A common family of triples therefore identifies every face. A supporting linear functional detects hull boundary points.",
+          "hypotheses": "Each set has at least three distinct points and no collinear triple. Triangulations cover the convex hull, use all input points and have no extra vertices. Compatibility means a vertex bijection matching triangular faces in both directions. The entire bijection is supplied with the example.",
+          "reviewer": "site-review-aOFASgqD0WpMH4ZPQouVNUxqBcgJ1IuucB9NZ5wbdyM",
+          "scope": "The statement imposes no cyclic requirement on the full correspondence.",
+          "source_statement": "There exist two equally large planar sets in general position with equal hull sizes and a prescribed bijection of all vertices for which no compatible triangulations realize that bijection."
+        },
+        "dependencies": "Mathlib convex hull and finite cardinality. Incidence of a boundary edge with a unique triangular face checks the square example.",
+        "domains": "Two finite sets in the real plane, indexed by the same finite type. The hull is two dimensional.",
+        "evidence": {
+          "audit_sha256": "efc3f4844e54d1a04c8596fc42f4cdfa092339fab65d2b226629db6b20aad6cf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f35e0a4cc320dd716d79f75faab934f4341f18c8b1683f1fc1d2100796164c14"
+        },
+        "nonvacuity": "On two copies of a square exchange two adjacent labels while keeping the others fixed. A boundary edge must map to a diagonal. Boundary edges have one incident face, while a diagonal used by a triangulation has two.",
+        "preparer": "site-publication-27049bf65a611f5ace84cfc969d0bc146e8707ce",
+        "reviewer": "site-review-aOFASgqD0WpMH4ZPQouVNUxqBcgJ1IuucB9NZ5wbdyM",
+        "source_sha256": "53161f5cd2df9d764b4c4578ee52694de5c61f8f7d1c4797e16dcc4611235e4b",
+        "target_digest": "2a350d4e8df7e53faace128fd082e12ec0fa30379cca9ff11b83d78275b69fc4"
+      },
+      "source": {
+        "authors": [
+          "Alan Saalfeld"
+        ],
+        "locator": "Problem 38, Partial and Related Results, prescribed full bijection",
+        "path": "README.md",
+        "prior_credit": "The Open Problems Project attributes the obstruction for prescribed pairs to Alan Saalfeld.",
+        "revision": "27049bf65a611f5ace84cfc969d0bc146e8707ce",
+        "sha256": "53161f5cd2df9d764b4c4578ee52694de5c61f8f7d1c4797e16dcc4611235e4b"
+      },
+      "state": "ready",
+      "target_digest": "2a350d4e8df7e53faace128fd082e12ec0fa30379cca9ff11b83d78275b69fc4"
     }
   }
 }
